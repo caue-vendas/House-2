@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Exclusivo do Hóspede | Experiência 5 Estrelas</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        body {
+            /* Fundo com imagem profissional de uma casa moderna/aconchegante e sobreposição escura elegante */
+            background: linear-gradient(rgba(5, 11, 20, 0.75), rgba(5, 11, 20, 0.85)), 
+                        url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80') no-repeat center center fixed;
+            background-size: cover;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 520px;
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 28px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+            overflow: hidden;
+            margin: 20px 0;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #FF385C 0%, #E61E4D 100%);
+            color: white;
+            padding: 35px 25px;
+            text-align: center;
+            position: relative;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .header h1 {
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 6px;
+        }
+
+        .header p {
+            font-size: 13px;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 25px;
+        }
+
+        .section-title {
+            font-size: 12px;
+            font-weight: 700;
+            color: #38bdf8;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin: 20px 0 12px 5px;
+        }
+
+        .wifi-box {
+            background: rgba(30, 41, 59, 0.7);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            border-radius: 20px;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 10px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .wifi-box h3 {
+            color: #38bdf8;
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .wifi-data {
+            font-size: 14px;
+            color: #ffffff;
+            background: rgba(15, 23, 42, 0.9);
+            padding: 10px 16px;
+            border-radius: 12px;
+            display: inline-block;
+            margin-top: 6px;
+            font-weight: 600;
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .card {
+            background: rgba(30, 41, 59, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 18px;
+            padding: 18px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .card:hover {
+            background: rgba(30, 41, 59, 0.9);
+            border-color: rgba(255, 255, 255, 0.15);
+        }
+
+        .icon {
+            font-size: 24px;
+            background: rgba(15, 23, 42, 0.8);
+            padding: 12px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            flex-shrink: 0;
+        }
+
+        .info h3 {
+            font-size: 15px;
+            font-weight: 700;
+            color: #f1f5f9;
+            margin-bottom: 6px;
+        }
+
+        .info p {
+            font-size: 13px;
+            color: #94a3b8;
+            line-height: 1.5;
+        }
+
+        .tourist-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+
+        .tourist-card {
+            background: rgba(30, 41, 59, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            border-radius: 16px;
+            padding: 16px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .tourist-icon {
+            font-size: 22px;
+            background: rgba(255, 56, 92, 0.15);
+            color: #FF385C;
+            padding: 10px;
+            border-radius: 12px;
+        }
+
+        .tourist-info h4 {
+            font-size: 14px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 3px;
+        }
+
+        .tourist-info p {
+            font-size: 12px;
+            color: #94a3b8;
+        }
+
+        .btn-whatsapp {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            background: linear-gradient(135deg, #25d366 0%, #1ebe57 100%);
+            color: white;
+            text-align: center;
+            padding: 16px;
+            border-radius: 16px;
+            font-weight: 700;
+            font-size: 14px;
+            text-decoration: none;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+            margin-top: 25px;
+            transition: filter 0.2s, transform 0.1s;
+        }
+
+        .btn-whatsapp:hover {
+            filter: brightness(1.1);
+        }
+
+        .btn-whatsapp:active {
+            transform: scale(0.98);
+        }
+
+        .footer {
+            text-align: center;
+            font-size: 11px;
+            color: #64748b;
+            margin-top: 20px;
+            margin-bottom: 5px;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Cabeçalho Principal -->
+    <div class="header">
+        <div class="badge">Guia Oficial do Hóspede</div>
+        <h1>🏡 Vila Bella Vista</h1>
+        <p>Sua experiência inesquecível começa aqui</p>
+    </div>
+
+    <div class="content">
+        <!-- Seção Conexão -->
+        <div class="wifi-box">
+            <h3>📶 Conexão Wi-Fi de Alta Velocidade</h3>
+            <p style="font-size: 13px; color: #cbd5e1; margin-top: 4px;">Rede: <b style="color:#fff">BellaVista_5G</b></p>
+            <div class="wifi-data">Senha: <u>hospedagem2026</u></div>
+        </div>
+
+        <div class="section-title">Manual & Regras da Casa</div>
+
+        <!-- Regras -->
+        <div class="card">
+            <div class="icon">📜</div>
+            <div class="info">
+                <h3>Regras de Convivência</h3>
+                <p>• Silêncio estrito nas áreas externas após as 22h.<br>• Proibido fumar no interior da residência.<br>• Manter a pia e utensílios limpos após o uso.</p>
+            </div>
+        </div>
+
+        <!-- Horários -->
+        <div class="card">
+            <div class="icon">⏰</div>
+            <div class="info">
+                <h3>Check-in & Check-out</h3>
+                <p><b>Check-in:</b> A partir das 14:00 (Autônomo por Fechadura Eletrônica)<br><b>Check-out:</b> Até às 11:00</p>
+            </div>
+        </div>
+
+        <div class="section-title">Turismo & Atrações Locais</div>
+
+        <!-- Pontos Turísticos e Dicas -->
+        <div class="tourist-grid">
+            <div class="tourist-card">
+                <div class="tourist-icon">🌊</div>
+                <div class="tourist-info">
+                    <h4>Mirante do Pôr do Sol</h4>
+                    <p>Vista panorâmica imperdível a apenas 5 minutos da propriedade.</p>
+                </div>
+            </div>
+
+            <div class="tourist-card">
+                <div class="tourist-icon">☕</div>
+                <div class="tourist-info">
+                    <h4>Cafeteria & Bistrô Central</h4>
+                    <p>Ótima opção para cafés da manhã artesanais e almoços leves.</p>
+                </div>
+            </div>
+
+            <div class="tourist-card">
+                <div class="tourist-icon">🛍️</div>
+                <div class="tourist-info">
+                    <h4>Feirinha de Artesanato</h4>
+                    <p>Acontecendo aos finais de semana na Praça Principal.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Suporte Anfitrião -->
+        <a href="https://wa.me/5512999999999?text=Olá!%20Estou%20hospedado%20na%20Vila%20Bella%20Vista%20e%20preciso%20de%20suporte." target="_blank" class="btn-whatsapp">
+            💬 Suporte Direto com o Anfitrião
+        </a>
+
+        <div class="footer">
+            Desenvolvido com padrão profissional para Temporada
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
